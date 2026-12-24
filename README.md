@@ -42,8 +42,8 @@ ninguno resuelve su problema ni reclama premio.
   por #879. #241 descartado al existir ya `p241/` de otra tanda.
 - Verificación clean-copy ejecutada en los cuatro paquetes (verify.py
   pasa desde copia limpia; SHA256SUMS en cada paquete).
-- Publicación GitHub: ver informe final (máximo un repo; si rate-limit,
-  todo queda local listo sin reintentar).
+- Publicación GitHub: un único repo https://github.com/davidbp87-droid/erdos-batch20-b2
+  con los cuatro paquetes (creado y pusheado 24-dic-2026, sin rate-limit).
 - Divulgación en cada paquete: Muse (Meta) Spark 1.3, David Balsa
   <davidbp87@gmail.com> autorizó y no comprobó personalmente las
   matemáticas, sin revisión por pares, consentimiento de publicación sí.

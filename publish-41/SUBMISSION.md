@@ -25,8 +25,7 @@ Verification: verify.py (stdlib) enumerates the 455 sums; published
 D(12)≤670 set as positive control; AP and colliding perturbations as
 negative controls.
 
-Repository: <to be filled by sender; package publish-41 in
-~/workspace/erdos-research/ if unpublished>
+Repository: https://github.com/davidbp87-droid/erdos-batch20-b2 (folder publish-41/)
 Reproduce: python3 verify.py; gcc -O2 -o b3b search.c -lm &&
 ./b3b 13 1200 200000000 777 1.2 0.02
 

@@ -39,8 +39,7 @@ on HiGHS dual bounds in two formulations, not a formal certificate.
 Novelty (checked 24 Dec 2026): no exact table or OEIS sequence for f(N)
 found in OEIS (incl. b-files), Erdős Problem a Day, arXiv, or Zenodo.
 
-Repository: <to be filled by sender; package publish-536 in
-~/workspace/erdos-research/ if unpublished>
+Repository: https://github.com/davidbp87-droid/erdos-batch20-b2 (folder publish-536/)
 Reproduce: python3 compute.py 160 && python3 verify.py
 
 Signed: David Balsa <davidbp87@gmail.com>

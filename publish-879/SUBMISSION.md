@@ -22,8 +22,7 @@ mip_gap = 0. Verification: verify.py (stdlib) checks coprimality, sums,
 max ω≤2, known values, brute force N≤22, negative controls. Optimality
 rests on HiGHS dual bounds.
 
-Repository: <to be filled by sender; package publish-879 in
-~/workspace/erdos-research/ if unpublished>
+Repository: https://github.com/davidbp87-droid/erdos-batch20-b2 (folder publish-879/)
 Reproduce: python3 compute.py && python3 verify.py
 
 Signed: David Balsa <davidbp87@gmail.com>

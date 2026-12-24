@@ -30,8 +30,7 @@ margin >1.0636) and n=19 (≤√6+√2) constructions and large-n quantitative
 relaxations; no T_δ table for n=20..26 found in Erdős Problem a Day,
 arXiv, or Zenodo/DataCite.
 
-Repository: <to be filled by sender; package publish-99 in
-~/workspace/erdos-research/ if unpublished>
+Repository: https://github.com/davidbp87-droid/erdos-batch20-b2 (folder publish-99/)
 Reproduce: python3 verify.py (exact); python3 search.py 20 1 (numerical)
 
 Signed: David Balsa <davidbp87@gmail.com>
