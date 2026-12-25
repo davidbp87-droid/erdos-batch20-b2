@@ -50,12 +50,22 @@ verify.py (standard library): every stored set is pairwise coprime
 (disjoint prime supports), sums to G(N), and has max ω ≤ 2; agreement with
 G(10), G(30), G(100), G(10000) above; exhaustive subset search exact for
 N ≤ 22; negative controls (non-coprime set, inflated G) detected.
-Optimality at large N rests on the HiGHS dual bound (mip_gap = 0), not a
-formal certificate.
+Optimality at N = 20000, 50000, 100000 is now certified exactly
+(2026-12-25, reviewer hint): `prices.json` gives nonnegative integer
+prices y_p for primes p <= N (880 / 1987 / 3026 nonzero) such that,
+with z_m = max(0, m - sum_{p|m} y_p), one has
+1 + sum_p y_p + sum_{m>=2} z_m = G(N) exactly. For any pairwise coprime
+A, sum_{m in A, m>=2} m <= sum_{m in A} (sum_{p|m} y_p + z_m)
+<= sum_p y_p + sum_m z_m, since each prime divides at most one member
+of A. `verify_prices.py` (stdlib, exact integer arithmetic, negative
+control included) checks the equality; combined with the optimal sets
+this certifies G(N) without trusting HiGHS. The prices are an integer
+optimal LP-dual solution (the LP relaxation is tight at these N).
 
 ## Files
 
 - `compute.py`, `verify.py`, `results.json`, `compute.log`,
+  `prices.json`, `verify_prices.py` (exact optimality certificate),
   `SHA256SUMS`, `SUBMISSION.md`.
 
 ## Disclosure
