@@ -1,5 +1,10 @@
 # Erdős #536 — exact values of f(N) for N ≤ 160, and f(200), f(250), f(300)
 
+**Correction (2026-12-25):** OEIS A401118 already tabulates f(n)
+for n ≤ 656 (October 2026), so the exact values below (N ≤ 160 and
+200/250/300) are **not new**; this table is an independent
+recomputation with explicit extremal sets.
+
 **Outcome: PARTIAL (finite exact data).** This does not estimate f(N)
 asymptotically and does not resolve Erdős #536.
 
@@ -69,12 +74,12 @@ Honest limitation: optimality for N > 36 rests on the HiGHS dual bounds
 
 ## Novelty check (24 December 2026)
 
-Searched OEIS (including b-files) by the initial values, Erdős Problem a
-Day, arXiv and Zenodo/DataCite for #536 exact values: no published exact
-table or OEIS sequence for f(N) was found. Known context: Abbott–Gardner
+Correction (2026-12-25): OEIS A401118 already gives f(n) for
+n ≤ 656 (October 2026); the original search by initial values missed
+it. The values here are therefore not new and no novelty is claimed:
+this is an independent recomputation. Known context: Abbott–Gardner
 lower bound (1−o(1))(log log N)N/log N; comment-thread upper bounds down to
-≈0.7845N (computer-assisted); Wang's f(N) = o(N) claim above. This table is
-offered as new finite data, not as an asymptotic advance.
+≈0.7845N (computer-assisted); Wang's f(N) = o(N) claim above.
 
 ## Files
 

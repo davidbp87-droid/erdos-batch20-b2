@@ -36,8 +36,9 @@ exhaustive branch-and-bound exact values agree for N ≤ 36, and negative
 controls ({6,10,15}; inflated f) are detected. Optimality for N > 36 rests
 on HiGHS dual bounds in two formulations, not a formal certificate.
 
-Novelty (checked 24 Dec 2026): no exact table or OEIS sequence for f(N)
-found in OEIS (incl. b-files), Erdős Problem a Day, arXiv, or Zenodo.
+Novelty: none claimed. Correction (2026-12-25): OEIS A401118 already
+tabulates f(n) for n ≤ 656 (October 2026), so these values are not
+new; this is an independent recomputation.
 
 Repository: https://github.com/davidbp87-droid/erdos-batch20-b2 (folder publish-536/)
 Reproduce: python3 compute.py 160 && python3 verify.py
