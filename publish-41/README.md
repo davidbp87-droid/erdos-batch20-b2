@@ -21,18 +21,22 @@ Erdős Problem a Day PARTIAL, 22 Dec 2026) are unaffected by finite data.
 A = {0, 53, 77, 164, 203, 469, 628, 809, 940, 1159, 1163, 1189, 1200}
 is a B₃ set: its C(15,3) = 455 triple sums with repetition are pairwise
 distinct. Hence **D(13) ≤ 1200**, equivalently a B₃ set of 13 marks exists
-inside {1,…,1201}. No optimality is claimed; D(13) is certainly smaller.
+inside {1,…,1201}. No optimality is claimed. **Correction (25 Dec 2026,
+reviewer):** this is weaker than the classical Bose–Chowla construction:
+for q = 13 it gives a 13-mark B₃ set of diameter 1110,
+{0, 15, 63, 397, 399, 705, 818, 847, 854, 935, 992, 1002, 1110}
+(all 455 triple sums distinct), so D(13) ≤ 1110 was already easy and
+the diameter-1200 witness above improves nothing.
 
 ## Novelty check (24 December 2026)
 
-OEIS A227358 published values end at k = 11, D(11) = 445. A verified Erdős
-Problem a Day submission (23/24 Dec 2026, filed under the sibling problem
-#241) gave the first published D(12) ≤ 670 witness
-{0,2,12,91,156,387,445,558,631,642,667,670}. Searches of OEIS (incl.
-b-files), Erdős Problem a Day, arXiv and Zenodo/DataCite on 24 Dec 2026
-found no published value or witness for D(13); to our knowledge this is
-the first published 13-mark B₃ witness. (The D(12) authors' 30-hour tabu
-search suggests D(13) well below 1200 is reachable with more compute.)
+**Withdrawn.** The claim that this was the first published 13-mark B₃
+witness was wrong: the classical Bose–Chowla construction with q = 13
+already gives diameter 1110 (set above), so a 13-mark witness, and a
+better diameter bound than 1200, were already available. OEIS A227358
+published values end at k = 11, D(11) = 445, and a verified Erdős
+Problem a Day submission (23/24 Dec 2026, under #241) gave
+D(12) ≤ 670, but neither fact makes the present witness new.
 
 ## Method
 
